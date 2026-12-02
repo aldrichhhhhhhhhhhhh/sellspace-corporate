@@ -58,6 +58,12 @@ export default async function VerificationPage({ searchParams }: VerificationPag
         .visit p { color: #b5c7bf; margin: 0 0 18px; }
         .visit a { color: #65d3b4; font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
         .visit a:hover { text-decoration: underline; }
+        .shopping-actions { margin-top: 24px; }
+        .shopping-actions h3 { margin: 0 0 16px; color: white; font-size: 15px; font-weight: 800; letter-spacing: 2px; }
+        .shopping-actions-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+        .shopping-button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 12px 22px; border: 1px solid var(--emerald); border-radius: 999px; background: var(--emerald); color: white !important; font-size: 13px; font-weight: 800; letter-spacing: .5px; text-decoration: none !important; transition: background .2s ease, border-color .2s ease; }
+        .shopping-button:hover { background: #066b59; border-color: #066b59; text-decoration: none !important; }
+        .shopping-button.coming-soon { border-color: #52635c; background: transparent; color: #91a69e !important; cursor: not-allowed; opacity: .8; }
         .verification-footer { padding: 35px 10px 10px; text-align: center; color: #84948c; font-size: 13px; }
         .verification-footer p { margin: 4px 0; }
         @media (max-width: 620px) {
@@ -161,6 +167,22 @@ export default async function VerificationPage({ searchParams }: VerificationPag
             <a href="https://sellspace-corporate.vercel.app/" target="_blank" rel="noopener noreferrer">
               sellspace-corporate.vercel.app
             </a>
+            <div className="shopping-actions">
+              <h3>START SHOPPING</h3>
+              <div className="shopping-actions-row">
+                <a
+                  className="shopping-button"
+                  href="https://sellspace-corporate.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  SHOP ON WEB
+                </a>
+                <button className="shopping-button coming-soon" type="button" disabled aria-disabled="true">
+                  MOBILE APP — COMING SOON
+                </button>
+              </div>
+            </div>
           </section>
 
           <footer className="verification-footer">
